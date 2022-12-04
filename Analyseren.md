@@ -1,5 +1,5 @@
 ## User Story
-Voor de analysefase moest ik een user story kiezen en de stof toepassen van de leertaken (living styleguide en custom properties), zo heb ik "maps" user story gekozen uit [fdnd-agency/buurtcampus-oost](https://github.com/orgs/fdnd-agency/projects/3).
+Voor de analysefase moest ik een user story kiezen en de stof toepassen van de deeltaken (living styleguide en custom properties), zo heb ik "maps" user story gekozen uit [fdnd-agency/buurtcampus-oost](https://github.com/orgs/fdnd-agency/projects/3).
 
 Verder heb ik onderzocht wat ik wilde toepassen uit de styleguide op de Plant Swap website, ik heb gekozen uit de volgende onderdelen:
 
