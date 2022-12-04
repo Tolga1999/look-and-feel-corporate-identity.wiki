@@ -1,10 +1,10 @@
-* :mag_right: [Analyseren](/)
+* :mag_right: [Analyseren](https://github.com/Tolga1999/look-and-feel-corporate-identity/wiki/Analyseren)
 
-* :clipboard: [Ontwerpen](/)
+* :clipboard: [Ontwerpen](https://github.com/Tolga1999/look-and-feel-corporate-identity/wiki/Ontwerpen)
 
-* :wrench: [Bouwen](/)
+* :wrench: [Bouwen](https://github.com/Tolga1999/look-and-feel-corporate-identity/wiki/Bouwen)
 
-* :gem: [Integreren](/)
+* :gem: [Integreren](https://github.com/Tolga1999/look-and-feel-corporate-identity/wiki/Integreren)
 
-* :interrobang: [Testen](/)
+* :interrobang: [Testen](https://github.com/Tolga1999/look-and-feel-corporate-identity/wiki/Testen)
 
