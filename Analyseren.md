@@ -14,4 +14,6 @@ _Hieronder een foto van de user story:_
 
 ![image](https://user-images.githubusercontent.com/112855878/205504174-d7f18410-2d35-4ba2-be45-551504d901a8.png)
 
+_Hieronder een link naar de styleguide:_
 
+https://tolga1999.github.io/look-and-feel-living-styleguide/
