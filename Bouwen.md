@@ -69,3 +69,7 @@ function closeLocation(){
     map.classList.remove('locationOn');
 }
 ```
+## Uitkomst
+![image](https://user-images.githubusercontent.com/112855878/205623825-319e35b3-050f-4b81-a510-8cb21b88112b.png)
+![image](https://user-images.githubusercontent.com/112855878/205623890-d59b8ffa-112b-4bc1-a092-953f7750d3c4.png)
+![image](https://user-images.githubusercontent.com/112855878/205623917-1324eac5-14a8-4946-9456-f03941a6345e.png)
