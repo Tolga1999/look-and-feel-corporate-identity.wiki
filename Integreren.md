@@ -2,3 +2,4 @@ Binnen de integratiefase heb ik een nieuwe live versie van mijn website via Gith
 
 _Hieronder de live versie:_
 
+https://tolga1999.github.io/look-and-feel-corporate-identity/
