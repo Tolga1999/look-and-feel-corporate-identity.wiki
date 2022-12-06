@@ -102,21 +102,21 @@ _Hieronder een voorbeeld van media queries:_
 _Hieronder een kleine voorbeeld van container queries:_
 
 ``` HTML
-    <section class="section-introduction">
-      <h1 class="h1-introduction">Styleguide Plantswap V1.0 (CUSTOM PROPERTIES)</h1>
-      <p class="p-introduction-second">Dit komt door container queries!</p>
-      <p>Dit is de styleguide gemaakt voor Plantswap. Een living styleguide biedt consistentie tussen merkuitingen, het
-        is een referentiekader voor je team en nieuwe ontwerpers/developers kunnen sneller aan de slag met een goede
-        merkreferentie.
-      </p>
-      <p>
-        Belangrijke punten:
-        <ul class="important-introduction">
-          <li>Het is naslagwerk, dus makkelijk en snel.</li>
-          <li>Een merk ontwikkelt, dus moet de styleguide up-to-date gehouden worden.</li>
-        </ul>
-      </p>
-    </section>
+  <section class="section-introduction">
+    <h1 class="h1-introduction">Styleguide Plantswap V1.0 (CUSTOM PROPERTIES)</h1>
+    <p class="p-introduction-second">Dit komt door container queries!</p>
+    <p>Dit is de styleguide gemaakt voor Plantswap. Een living styleguide biedt consistentie tussen merkuitingen, het
+      is een referentiekader voor je team en nieuwe ontwerpers/developers kunnen sneller aan de slag met een goede
+      merkreferentie.
+    </p>
+    <p>
+      Belangrijke punten:
+      <ul class="important-introduction">
+        <li>Het is naslagwerk, dus makkelijk en snel.</li>
+        <li>Een merk ontwikkelt, dus moet de styleguide up-to-date gehouden worden.</li>
+      </ul>
+    </p>
+  </section>
 ```
 
 ``` CSS
