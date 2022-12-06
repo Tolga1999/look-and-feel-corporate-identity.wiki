@@ -1,5 +1,5 @@
 ## Styleguide
-Voor deze deeltaak heb ik gebruik gemaakt van de styleguide, ik heb de stof doorgenomen van de workshop over "custom properties".
+Voor deze deeltaak heb ik gebruik gemaakt van de styleguide, ik heb de stof doorgenomen van de workshop over "custom properties" en gekeken naar de volgende bron: [MDN custom properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_custom_properties).
 
 ## Code
 De variabelen zijn gemaakt in de root en toegepast op classes, de meeste waardes van de variabelen gaan over de kleuren en fonts. Ik vind zelf dat ik meer variabelen moet maken voor specifieke elementen bijvoorbeeld `--text-color-white`.
