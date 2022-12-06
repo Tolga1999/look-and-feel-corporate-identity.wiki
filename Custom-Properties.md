@@ -4,7 +4,7 @@ Voor deze deeltaak heb ik gebruik gemaakt van de styleguide.
 ## Code
 De variabelen zijn gemaakt in de root en toegepast op classes, de meeste waardes van de variabelen gaan over de kleuren en fonts. Ik vind zelf dat ik meer variabelen moet maken voor specifieke elementen bijvoorbeeld `--text-color-white`.
 
-`` CSS
+``` CSS
 /* Custom properties */
 :root {
   --blue: #333467;
