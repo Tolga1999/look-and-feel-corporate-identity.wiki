@@ -31,5 +31,13 @@ header {
   color: var(--white);
 }
 ```
+## Structuur CSS
+Voor beter structuur binnen CSS maak ik al een lange tijd gebruik van de volgende dingen:
+
+* comments met korte uitleg (als dit nodig is)
+* CSS van boven naar beneden schrijven (net zoals HTML)
+* Scheiding comments tussen onderdelen styling.
+
+Al deze onderdelen geven mij beter overzicht en.
 
 ## Media Queries
