@@ -1,5 +1,5 @@
 ## Styleguide
-Voor deze deeltaak heb ik gebruik gemaakt van de styleguide.
+Voor deze deeltaak heb ik gebruik gemaakt van de styleguide, ik heb de stof doorgenomen van de workshop over "custom properties".
 
 ## Code
 De variabelen zijn gemaakt in de root en toegepast op classes, de meeste waardes van de variabelen gaan over de kleuren en fonts. Ik vind zelf dat ik meer variabelen moet maken voor specifieke elementen bijvoorbeeld `--text-color-white`.
@@ -32,12 +32,43 @@ header {
 }
 ```
 ## Structuur CSS
-Voor beter structuur binnen CSS maak ik al een lange tijd gebruik van de volgende dingen:
+Voor beter structuur binnen CSS maak ik al een lange tijd gebruik van de volgende "regels":
 
 * comments met korte uitleg (als dit nodig is)
 * CSS van boven naar beneden schrijven (net zoals HTML)
 * Scheiding comments tussen onderdelen styling.
 
-Al deze onderdelen geven mij beter overzicht en.
+Al deze onderdelen bieden mij structuur en overzicht (ook voor andere ontwikkelaars die mijn code willen bestuderen).
+
+_Voorbeeld comments met korte uitleg:_
+``` CSS
+html {
+  /* padding-top toegevoegd door de fixed header (het valt er anders achter) */
+  scroll-padding-top: 13vh;
+  scroll-behavior: smooth;
+}
+```
+_Voorbeeld scheiding comments tussen onderdelen:_
+``` CSS
+/* HEADER */
+.fotos-header-onderdeel-desktop {
+  width: 50vw;
+  margin: 0;
+}
+
+/* HEADER END */
+
+/* LOGO */
+.container-logo-img {
+  display: flex;
+}
+
+.container-logo-img img {
+  max-width: 15rem;
+  height: auto;
+}
+
+/* LOGO END */
+```
 
 ## Media Queries
