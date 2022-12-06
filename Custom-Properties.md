@@ -102,7 +102,7 @@ _Hieronder een voorbeeld van media queries:_
 _Hieronder een kleine voorbeeld van container queries:_
 
 ``` HTML
-<section class="section-introduction">
+    <section class="section-introduction">
       <h1 class="h1-introduction">Styleguide Plantswap V1.0 (CUSTOM PROPERTIES)</h1>
       <p class="p-introduction-second">Dit komt door container queries!</p>
       <p>Dit is de styleguide gemaakt voor Plantswap. Een living styleguide biedt consistentie tussen merkuitingen, het
