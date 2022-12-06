@@ -72,5 +72,64 @@ _Voorbeeld scheiding comments tussen onderdelen:_
 ```
 
 ## Media Queries
-Ik heb vooral media queries gebruikt voor de leertaak "look-and-feel-corporate-identity". Ik heb voor deze deeltaak gebruik gemaakt van een klein beetje media queries en ik heb zelf ook een beetje zitten testen met container queries (container queries lijken op media queries maar baseren de breakpoint op het element zelf in plaats van de viewport).
+Ik heb vooral media queries gebruikt voor de leertaak "look-and-feel-corporate-identity". Ik heb voor deze deeltaak gebruik gemaakt van een klein beetje media queries en ik heb ook een beetje zitten testen met container queries (container queries lijken op media queries maar baseren de breakpoint op het element zelf in plaats van de viewport).
+
+_Hieronder een voorbeeld van media queries:_
+``` CSS
+/* MEDIA QUERY VOOR HELE PAGINA */
+@media (max-width: 60em) {
+  header {
+    display: none; /* navigatie wordt voor nu uitgezet */
+  }
+
+  main {
+    margin: 2%;
+    margin-bottom: 3vh;
+  }
+
+  section {
+    margin: 0;
+  }
+
+  img{
+    display: flex;
+    flex-direction: column;
+  }
+}
+/* MEDIA QUERY END */
+```
+
+_Hieronder een kleine voorbeeld van container queries:_
+``` CSS
+/* CONTAINER QUERY (gebaseerd op elementen) */
+.section-introduction{
+  container-type: inline-size;
+}
+
+/* of max-width: 600px */
+@container (width <= 600px){
+
+  .h1-introduction{
+    display: none;
+  }
+
+  .p-introduction-second {
+    opacity: 1;
+    color: var(--orange);
+    animation: h1 2s infinite;
+  }
+
+  .p-introduction-second:hover {
+    transform: scale(1.5);
+  }
+}
+
+/* CONTAINER QUERY END */
+
+@keyframes h1 {
+  50% {color: green;}
+  100% {color: red;}
+}
+```
+
 
