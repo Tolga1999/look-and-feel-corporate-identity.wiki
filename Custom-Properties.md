@@ -72,3 +72,5 @@ _Voorbeeld scheiding comments tussen onderdelen:_
 ```
 
 ## Media Queries
+Ik heb vooral media queries gebruikt voor de leertaak "look-and-feel-corporate-identity". Ik heb voor deze deeltaak gebruik gemaakt van een klein beetje media queries en ik heb zelf ook een beetje zitten testen met container queries (container queries lijken op media queries maar baseren de breakpoint op het element zelf in plaats van de viewport).
+
